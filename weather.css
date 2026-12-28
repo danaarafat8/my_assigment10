@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #ffffff;
+    font-family: Arial, sans-serif;
+    padding: 13px;
+}
+
+.app {
+    background: #10101b;
+    max-width: 700px;
+    min-height: 95vh;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    color: white;
+}
+
+header {
+    background: #191d35;
+    text-align: right;
+    padding: 25px 30px;
+    border-bottom: 3px solid #ffc107;
+}
+
+header h2 {
+    color: #ffc107;
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #aaa;
+    font-size: 13px;
+}
+
+main {
+    padding: 40px 20px;
+    flex: 1;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    flex-direction: row;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 17px;
+    background: #191d35;
+    border: 2px solid #393447;
+    border-radius: 12px;
+    color: white;
+    outline: none;
+    font-size: 14px;
+    text-align: right;
+}
+
+input::placeholder {
+    color: #777;
+}
+
+button {
+    background: #ffc107;
+    color: #000;
+    border: none;
+    border-radius: 12px;
+    padding: 15px 25px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #e5a900;
+}
+
+#message {
+    color: #ffc107;
+    margin-top: 15px;
+    text-align: center;
+}
+
+.history {
+    margin-top: 25px;
+    text-align: right;
+}
+
+.history > p {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+#historyList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.history-item {
+    background: #191d35;
+    color: #ddd;
+    border: 1px solid #393447;
+    padding: 9px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.history-item:hover {
+    border-color: #ffc107;
+}
+
+.weather-card {
+    background: #191d35;
+    border: 1px solid #393447;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    margin-top: 25px;
+}
+
+.weather-card h2 {
+    color: #ffc107;
+}
+
+.weather-icon {
+    font-size: 50px;
+    margin: 15px;
+}
+
+.temperature {
+    font-size: 35px;
+    margin: 10px;
+}
+
+.weather-card p {
+    color: #ccc;
+    margin-top: 10px;
+}
+
+footer {
+    background: #0b0b14;
+    color: #666;
+    text-align: center;
+    padding: 25px 10px;
+    font-size: 13px;
+}
+
+@media (max-width: 450px) {
+    header h2 {
+        font-size: 19px;
+    }
+
+    .search-box {
+        gap: 7px;
+    }
+
+    button {
+        padding: 12px 17px;
+    }
+}
